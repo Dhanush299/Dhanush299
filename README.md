@@ -39,7 +39,7 @@ I’m an aspiring **Application Developer** and **MCA graduate** with a strong i
 
 ## 📬 Get in Touch
 
-- 💼 LinkedIn: https://linkedin.com/in/dhanush-s  
+- 💼 LinkedIn:www.linkedin.com/in/dhanush-s-70bab92a5 
 - 🧑‍💻 GitHub: https://github.com/Dhanush299  
 - 📧 Email: ds831518@gmail.com  
 
